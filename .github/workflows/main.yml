@@ -25,4 +25,4 @@ jobs:
         # pytest tests/
     - name: Build Docker compose
       run: |
-        docker-compose build
+        docker compose build
