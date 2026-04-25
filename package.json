@@ -1,0 +1,9 @@
+{
+  "name": "real-estate-prediction-system",
+  "version": "1.0.0",
+  "description": "Capstone Project",
+  "scripts": {
+    "start": "docker-compose up -d",
+    "stop": "docker-compose down"
+  }
+}

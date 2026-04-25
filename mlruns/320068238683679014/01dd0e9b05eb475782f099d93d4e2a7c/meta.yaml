@@ -1,0 +1,15 @@
+artifact_uri: file:///D:/Real%20Estate%20Price%20Prediction%20System/mlruns/320068238683679014/01dd0e9b05eb475782f099d93d4e2a7c/artifacts
+end_time: 1776879189234
+entry_point_name: ''
+experiment_id: '320068238683679014'
+lifecycle_stage: active
+run_id: 01dd0e9b05eb475782f099d93d4e2a7c
+run_name: efficient-flea-287
+run_uuid: 01dd0e9b05eb475782f099d93d4e2a7c
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1776879185118
+status: 3
+tags: []
+user_id: ASHU
